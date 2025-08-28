@@ -1,0 +1,77 @@
+{
+  "42": {
+    "train": {
+      "n": 200,
+      "unique_dbs": 18,
+      "difficulty": {
+        "null": 200
+      },
+      "category": {
+        "Query": 132,
+        "Management": 68
+      }
+    },
+    "dev": {
+      "n": 70,
+      "unique_dbs": 17,
+      "difficulty": {
+        "null": 70
+      },
+      "category": {
+        "Query": 48,
+        "Management": 22
+      }
+    },
+    "dev_seen_fraction": 1.0
+  },
+  "0": {
+    "train": {
+      "n": 200,
+      "unique_dbs": 18,
+      "difficulty": {
+        "null": 200
+      },
+      "category": {
+        "Query": 126,
+        "Management": 74
+      }
+    },
+    "dev": {
+      "n": 70,
+      "unique_dbs": 18,
+      "difficulty": {
+        "null": 70
+      },
+      "category": {
+        "Management": 16,
+        "Query": 54
+      }
+    },
+    "dev_seen_fraction": 1.0
+  },
+  "123": {
+    "train": {
+      "n": 200,
+      "unique_dbs": 18,
+      "difficulty": {
+        "null": 200
+      },
+      "category": {
+        "Query": 129,
+        "Management": 71
+      }
+    },
+    "dev": {
+      "n": 70,
+      "unique_dbs": 18,
+      "difficulty": {
+        "null": 70
+      },
+      "category": {
+        "Query": 51,
+        "Management": 19
+      }
+    },
+    "dev_seen_fraction": 1.0
+  }
+}

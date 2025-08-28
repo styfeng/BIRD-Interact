@@ -1,0 +1,1 @@
+core_record employment_and_income expenses_and_assets bank_and_transactions credit_and_compliance credit_accounts_and_history

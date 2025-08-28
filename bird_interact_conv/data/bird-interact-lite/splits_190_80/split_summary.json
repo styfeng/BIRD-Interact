@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "used_unseen": 30,
+    "used_seen": 50,
+    "dev_seen_in_train_fraction": 1.0,
+    "dev_unseen_in_train_fraction": 0.0,
+    "target_unseen": 40
+  },
+  "train": {
+    "n": 190,
+    "unique_dbs": 16,
+    "category": {
+      "Query": 127,
+      "Management": 63
+    },
+    "difficulty": {
+      "Moderate": 85,
+      "Simple": 63,
+      "Challenging": 42
+    },
+    "db_counts_top10": [
+      [
+        "crypto",
+        14
+      ],
+      [
+        "disaster",
+        14
+      ],
+      [
+        "insider",
+        14
+      ],
+      [
+        "news",
+        14
+      ],
+      [
+        "polar",
+        14
+      ],
+      [
+        "museum",
+        13
+      ],
+      [
+        "cross_db",
+        12
+      ],
+      [
+        "solar",
+        12
+      ],
+      [
+        "cybermarket",
+        11
+      ],
+      [
+        "fake",
+        11
+      ]
+    ]
+  },
+  "dev_seen": {
+    "n": 50,
+    "unique_dbs": 16,
+    "category": {
+      "Query": 33,
+      "Management": 17
+    },
+    "difficulty": {
+      "Moderate": 22,
+      "Simple": 17,
+      "Challenging": 11
+    },
+    "db_counts_top10": [
+      [
+        "robot",
+        6
+      ],
+      [
+        "vaccine",
+        6
+      ],
+      [
+        "credit",
+        5
+      ],
+      [
+        "mental",
+        4
+      ],
+      [
+        "cybermarket",
+        4
+      ],
+      [
+        "fake",
+        4
+      ],
+      [
+        "virtual",
+        4
+      ],
+      [
+        "gaming",
+        4
+      ],
+      [
+        "solar",
+        3
+      ],
+      [
+        "cross_db",
+        3
+      ]
+    ]
+  },
+  "dev_unseen": {
+    "n": 30,
+    "unique_dbs": 2,
+    "category": {
+      "Query": 20,
+      "Management": 10
+    },
+    "difficulty": {
+      "Moderate": 17,
+      "Simple": 11,
+      "Challenging": 2
+    },
+    "db_counts_top10": [
+      [
+        "archeology",
+        15
+      ],
+      [
+        "alien",
+        15
+      ]
+    ]
+  },
+  "dev_concat": {
+    "n": 80,
+    "unique_dbs": 18,
+    "category": {
+      "Query": 53,
+      "Management": 27
+    },
+    "difficulty": {
+      "Moderate": 39,
+      "Simple": 28,
+      "Challenging": 13
+    },
+    "db_counts_top10": [
+      [
+        "archeology",
+        15
+      ],
+      [
+        "alien",
+        15
+      ],
+      [
+        "robot",
+        6
+      ],
+      [
+        "vaccine",
+        6
+      ],
+      [
+        "credit",
+        5
+      ],
+      [
+        "mental",
+        4
+      ],
+      [
+        "cybermarket",
+        4
+      ],
+      [
+        "fake",
+        4
+      ],
+      [
+        "virtual",
+        4
+      ],
+      [
+        "gaming",
+        4
+      ]
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+ CREATE TYPE public.acctscope_enum AS ENUM ('Margin', 'Spot', 'Options', 'Futures');
+ CREATE TYPE public.cancelnote_enum AS ENUM ('Expired', 'InsufficientFunds', 'UserRequested');
+ CREATE TYPE public.collcoin_enum AS ENUM ('USDT', 'USDC', 'BTC', 'ETH');
+ CREATE TYPE public.dealedge_enum AS ENUM ('Sell', 'Buy');
+ CREATE TYPE public.exectune_enum AS ENUM ('Maker', 'Taker');
+ CREATE TYPE public.feecoin_enum AS ENUM ('USDC', 'USD', 'USDT');
+ CREATE TYPE public.feerange_enum AS ENUM ('Tier4', 'Tier1', 'Tier3', 'Tier2');
+ CREATE TYPE public.levscale_enum AS ENUM ('1', '2', '3', '5', '10', '20', '50', '100');
+ CREATE TYPE public.makermotion_enum AS ENUM ('Low', 'Medium', 'High');
+ CREATE TYPE public.margform_enum AS ENUM ('Isolated', 'Cross');
+ CREATE TYPE public.mktfeel_enum AS ENUM ('Bearish', 'Bullish', 'Neutral');
+ CREATE TYPE public.orderbase_enum AS ENUM ('API', 'Web', 'Mobile', 'Bot');
+ CREATE TYPE public.orderflow_enum AS ENUM ('New', 'PartiallyFilled', 'Cancelled', 'Filled');
+ CREATE TYPE public.ordertune_enum AS ENUM ('Stop', 'Market', 'Limit', 'StopLimit');
+ CREATE TYPE public.posedge_enum AS ENUM ('Short', 'Long');
+ CREATE TYPE public.posmagn_enum AS ENUM ('1', '2', '3', '5', '10', '20', '50', '100');
+ CREATE TYPE public.techmeter_enum AS ENUM ('Buy', 'Sell', 'Hold');
+ CREATE TYPE public.timespan_enum AS ENUM ('IOC', 'GTC', 'GTD', 'FOK');
+ CREATE TYPE public.whalemotion_enum AS ENUM ('Low', 'Medium', 'High');
+ CREATE TYPE public.wsstate_enum AS ENUM ('Connected', 'Disconnected');
+

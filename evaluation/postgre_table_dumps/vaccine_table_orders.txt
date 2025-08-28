@@ -1,0 +1,1 @@
+shipments container transportinfo vaccinedetails regulatoryandmaintenance sensordata datalogger

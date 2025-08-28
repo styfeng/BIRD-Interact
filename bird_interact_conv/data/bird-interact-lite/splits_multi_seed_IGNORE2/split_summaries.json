@@ -1,0 +1,89 @@
+{
+  "42": {
+    "train": {
+      "n": 200,
+      "unique_dbs": 18,
+      "category": {
+        "Query": 132,
+        "Management": 68
+      },
+      "difficulty": {
+        "Moderate": 90,
+        "Simple": 68,
+        "Challenging": 42
+      }
+    },
+    "dev": {
+      "n": 70,
+      "unique_dbs": 18,
+      "category": {
+        "Query": 47,
+        "Management": 23
+      },
+      "difficulty": {
+        "Moderate": 30,
+        "Simple": 30,
+        "Challenging": 10
+      }
+    },
+    "dev_seen_fraction": 1.0
+  },
+  "0": {
+    "train": {
+      "n": 200,
+      "unique_dbs": 18,
+      "category": {
+        "Query": 129,
+        "Management": 71
+      },
+      "difficulty": {
+        "Moderate": 90,
+        "Simple": 68,
+        "Challenging": 42
+      }
+    },
+    "dev": {
+      "n": 70,
+      "unique_dbs": 15,
+      "category": {
+        "Query": 47,
+        "Management": 23
+      },
+      "difficulty": {
+        "Challenging": 19,
+        "Moderate": 30,
+        "Simple": 21
+      }
+    },
+    "dev_seen_fraction": 1.0
+  },
+  "123": {
+    "train": {
+      "n": 200,
+      "unique_dbs": 18,
+      "category": {
+        "Query": 129,
+        "Management": 71
+      },
+      "difficulty": {
+        "Moderate": 91,
+        "Simple": 68,
+        "Challenging": 41
+      }
+    },
+    "dev": {
+      "n": 70,
+      "unique_dbs": 17,
+      "category": {
+        "Query": 47,
+        "Management": 23
+      },
+      "difficulty": {
+        "Moderate": 34,
+        "Challenging": 22,
+        "Simple": 14
+      }
+    },
+    "dev_seen_fraction": 1.0
+  }
+}
